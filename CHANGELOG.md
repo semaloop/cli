@@ -1,3 +1,10 @@
+# [1.18.0](https://github.com/semaloop/cli/compare/v1.17.0...v1.18.0) (2026-11-30)
+
+
+### Features
+
+* post the test sync plan as a pull request comment ([#35](https://github.com/semaloop/cli/issues/35)) ([697a090](https://github.com/semaloop/cli/commit/697a09008e6e22f358b7eb2e01e4886946a7690c))
+
 # [1.17.0](https://github.com/semaloop/cli/compare/v1.16.0...v1.17.0) (2026-11-27)
 
 
