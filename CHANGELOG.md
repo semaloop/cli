@@ -1,3 +1,10 @@
+# [1.19.0](https://github.com/semaloop/cli/compare/v1.18.0...v1.19.0) (2026-11-30)
+
+
+### Features
+
+* remove take_over_test_id once a sync has taken the test over ([#34](https://github.com/semaloop/cli/issues/34)) ([6a78dd7](https://github.com/semaloop/cli/commit/6a78dd7456260c579303286c34484567f992f1c6))
+
 # [1.18.0](https://github.com/semaloop/cli/compare/v1.17.0...v1.18.0) (2026-11-30)
 
 
